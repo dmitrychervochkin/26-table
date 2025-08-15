@@ -1,0 +1,21 @@
+.table-header {
+    background-color: #ececec;
+    text-align: left;
+
+    & th {
+        padding: 10px 20px;
+        border: 1px solid #c0c0c0;
+        transition: background-color 0.2s;
+
+        & div {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            justify-content: space-between;
+        }
+        &:not(:first-child):hover {
+            cursor: pointer;
+            background-color: #d3d1d1;
+        }
+    }
+}
